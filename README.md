@@ -2,7 +2,11 @@
 <h1 align="center">Hi 👋, I'm Md. Tahsin Azad Shaikat</h1>
 <h3 align="center">Undergraduate Student from BAIUST in Bangladesh</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shaikat020&label=Profile%20views&color=0e75b6&style=flat" alt="shaikat020" /> </p>
+<p align="left"> 
+  <img src="https://komarev.com/ghpvc/?username=shaikat020&label=Profile%20views&color=0e75b6&style=flat" alt="shaikat020" /> 
+  <img src="https://img.shields.io/github/followers/shaikat020?label=Followers&style=flat&color=0e75b6" alt="followers">
+  <img src="https://img.shields.io/github/stars/shaikat020?label=Stars&style=flat&color=0e75b6" alt="stars">
+</p>
 
 
 
