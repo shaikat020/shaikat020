@@ -1,6 +1,6 @@
 ![logo](https://github.com/shaikat020/shaikat020/blob/main/logo.jpeg) 
 <h1 align="center">Hi 👋, I'm Md. Tahsin Azad Shaikat</h1>
-<h3 align="center">Undergraduate Student from BAIUST in Bangladesh</h3>
+<h3 align="center">Graduate from BAIUST in Bangladesh</h3>
 
 <p align="left"> 
   <img src="https://komarev.com/ghpvc/?username=shaikat020&label=Profile%20views&color=0e75b6&style=flat" alt="shaikat020" /> 
@@ -10,7 +10,8 @@
 
 
 
-- 🌱 I’m currently learning **JavaScript, React**
+- 🤖 I’m exploring AI, including **Machine Learning, Computer Vision, and NLP**
+- 🌱 I’m also learning **JavaScript and React**
 
 - 📫 How to reach me **tahsin.azad.skt@gmail.com**
 
